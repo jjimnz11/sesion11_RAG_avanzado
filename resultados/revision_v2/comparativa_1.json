@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Cómo se llama cuando el modelo se aprende de memoria los ejemplos y luego falla con datos nuevos?",
+    "consulta": "¿Cómo se llama cuando el modelo se aprende de memoria los ejemplos y luego falla con datos nuevos?",
+    "reescritura": "original",
+    "respuesta": "un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. [Machine Learning - Bloque 1.pdf, p.79]",
+    "recuperados": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.3494241237640381
+      },
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.4172585606575012
+      },
+      {
+        "id": 82,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 73,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 73 Machine Learning – Ejemplo Clásico",
+        "distancia": 0.4242776126530591
+      },
+      {
+        "id": 85,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 76,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 76 El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. Es un subconjunto de la Inteligencia Artificial (IA) y se basa en la idea de que las máquinas pueden aprender de los datos y mejorar su rendimiento con el tiempo. Veamos el siguiente video",
+        "distancia": 0.4412587355066814
+      }
+    ],
+    "contextos": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.3494241237640381
+      },
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.4172585606575012
+      },
+      {
+        "id": 82,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 73,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 73 Machine Learning – Ejemplo Clásico",
+        "distancia": 0.4242776126530591
+      },
+      {
+        "id": 85,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 76,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 76 El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. Es un subconjunto de la Inteligencia Artificial (IA) y se basa en la idea de que las máquinas pueden aprender de los datos y mejorar su rendimiento con el tiempo. Veamos el siguiente video",
+        "distancia": 0.4412587355066814
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Cómo se llama cuando el modelo se aprende de memoria los ejemplos y luego falla con datos nuevos?",
+    "consulta": "¿Cómo se llama cuando el modelo se aprende de memoria los ejemplos y luego falla con datos nuevos? overfitting, memorización",
+    "reescritura": "expandida",
+    "respuesta": "un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. [Machine Learning - Bloque 1.pdf, p.79]",
+    "recuperados": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.285888135433197
+      },
+      {
+        "id": 85,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 76,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 76 El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. Es un subconjunto de la Inteligencia Artificial (IA) y se basa en la idea de que las máquinas pueden aprender de los datos y mejorar su rendimiento con el tiempo. Veamos el siguiente video",
+        "distancia": 0.4371996000767191
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.44503137796930103
+      },
+      {
+        "id": 82,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 73,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 73 Machine Learning – Ejemplo Clásico",
+        "distancia": 0.44569034031744326
+      }
+    ],
+    "contextos": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.285888135433197
+      },
+      {
+        "id": 85,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 76,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 76 El aprendizaje automático (Machine Learning) es un campo de estudio y aplicación que implica el desarrollo de algoritmos que aprenden y son capaces de realizar predicciones o tomar decisiones sin estar explícitamente programadas. Es un subconjunto de la Inteligencia Artificial (IA) y se basa en la idea de que las máquinas pueden aprender de los datos y mejorar su rendimiento con el tiempo. Veamos el siguiente video",
+        "distancia": 0.4371996000767191
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.44503137796930103
+      },
+      {
+        "id": 82,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 73,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 73 Machine Learning – Ejemplo Clásico",
+        "distancia": 0.44569034031744326
+      }
+    ],
+    "ruta": "respuesta"
+  }
+}

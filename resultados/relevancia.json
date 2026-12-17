@@ -1,0 +1,54 @@
+{
+  "antes": [
+    {
+      "id": 1,
+      "nota": 1,
+      "motivo": "El fragmento no responde a la pregunta. El texto parece ser una descripción de un curso o materia relacionada con Data Analytics, pero no proporciona información sobre cómo se agrupan los datos sin etiquetas.",
+      "clase": "incorrecto"
+    },
+    {
+      "id": 177,
+      "nota": 10,
+      "motivo": "El fragmento responde directamente a la pregunta mencionando el término \"FRClustering\" y describe el objetivo de agrupar instancias parecidas en clusters.",
+      "clase": "correcto"
+    },
+    {
+      "id": 26,
+      "nota": 1,
+      "motivo": "El fragmento no responde a la pregunta sobre cómo agrupar datos sin etiquetas.",
+      "clase": "incorrecto"
+    },
+    {
+      "id": 18,
+      "nota": 5,
+      "motivo": "El fragmento trata sobre los primeros pasos con Python y menciona tipos de datos básicos, pero no se refiere específicamente a cómo agrupar datos cuando no tienen etiquetas.",
+      "clase": "ambiguo"
+    }
+  ],
+  "despues": [
+    {
+      "id": 3,
+      "nota": 1,
+      "motivo": "El fragmento no responde a la pregunta sobre cómo se agrupan los datos sin etiquetas.",
+      "clase": "incorrecto"
+    },
+    {
+      "id": 176,
+      "nota": 10,
+      "motivo": "El fragmento responde directamente a la pregunta sobre cómo se agrupan los datos cuando no tienen etiquetas, mencionando el Aprendizaje No Supervisado y herramientas como Clustering.",
+      "clase": "correcto"
+    },
+    {
+      "id": 145,
+      "nota": 5,
+      "motivo": "El fragmento trata sobre la primera clase de Machine Learning pero no menciona nada sobre cómo se agrupan los datos sin etiquetas.",
+      "clase": "ambiguo"
+    },
+    {
+      "id": 18,
+      "nota": 5,
+      "motivo": "El fragmento trata sobre los primeros pasos con Python y menciona tipos de datos básicos, pero no se refiere específicamente a cómo agrupar datos cuando no tienen etiquetas.",
+      "clase": "ambiguo"
+    }
+  ]
+}

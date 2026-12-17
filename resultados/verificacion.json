@@ -1,0 +1,24 @@
+{
+  "fecha_ejecucion": "2026-12-17",
+  "timezone": "Europe/Madrid",
+  "rag_original_sin_cambios": true,
+  "rag_sha256": "e5efdefde8459dad839d0fa823e3fc1d86cf0325a2fa8f475665c07977b58ae8",
+  "pruebas_unitarias": {
+    "ejecutadas": 13,
+    "correctas": 13
+  },
+  "modelo_ollama": "llama3.1:latest",
+  "digest_ollama": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "experimento": {
+    "top_k": 4,
+    "max_distance": 0.65,
+    "temperatura": 0,
+    "seed": 42,
+    "num_ctx_generador": 4096,
+    "num_ctx_juez": 8192
+  },
+  "nota": "Caso principal seleccionado tras explorar cuatro preguntas; no es una evaluación independiente.",
+  "revision": "v3: consulta técnica específica",
+  "mejora_sha256": "66e38a5a2a771d6a92279f21ce4e22afafc33c41626c265e52242b413183e04b",
+  "baseline": "Se reutiliza la ejecución original antes de exploracion_3.json, sin regenerar ni alterar la respuesta."
+}

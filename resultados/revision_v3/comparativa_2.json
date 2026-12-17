@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Cómo puedo evitar que un modelo se aprenda los datos de memoria?",
+    "consulta": "¿Cómo puedo evitar que un modelo se aprenda los datos de memoria?",
+    "reescritura": "original",
+    "respuesta": "un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. [Machine Learning - Bloque 1.pdf, p.79]",
+    "recuperados": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.3962943081504888
+      },
+      {
+        "id": 176,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 21,
+        "texto": "FR Machine Learning • Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). • A diferencia del Aprendizaje Supervisado, el objetivo ya no pasa por predecir la etiqueta, sino por encontrar patrones en el set de datos. • Las principales herramientas en Aprendizaje No Supervisado son: • Clustering • Reducción de dimensionalidad 21 Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4687591791152803
+      },
+      {
+        "id": 156,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 2,
+        "texto": "Valores Atípicos y Datos Faltantes 8 Preprocesamiento: Encoders 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17 Bloque 3 - Regresión, Clustering y",
+        "distancia": 0.4740046262740939
+      },
+      {
+        "id": 94,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 2,
+        "texto": "Valores Atípicos y Datos Faltantes 8 Preprocesamiento: Encoders 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17",
+        "distancia": 0.4779764440087706
+      }
+    ],
+    "contextos": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.3962943081504888
+      },
+      {
+        "id": 176,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 21,
+        "texto": "FR Machine Learning • Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). • A diferencia del Aprendizaje Supervisado, el objetivo ya no pasa por predecir la etiqueta, sino por encontrar patrones en el set de datos. • Las principales herramientas en Aprendizaje No Supervisado son: • Clustering • Reducción de dimensionalidad 21 Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4687591791152803
+      },
+      {
+        "id": 156,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 2,
+        "texto": "Valores Atípicos y Datos Faltantes 8 Preprocesamiento: Encoders 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17 Bloque 3 - Regresión, Clustering y",
+        "distancia": 0.4740046262740939
+      },
+      {
+        "id": 94,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 2,
+        "texto": "Valores Atípicos y Datos Faltantes 8 Preprocesamiento: Encoders 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17",
+        "distancia": 0.4779764440087706
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Cómo puedo evitar que un modelo se aprenda los datos de memoria?",
+    "consulta": "overfitting, regularización, hiperparámetros",
+    "reescritura": "expandida",
+    "respuesta": "Regularización [Machine Learning - Bloque 3.pdf, p.43]",
+    "recuperados": [
+      {
+        "id": 57,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 51,
+        "texto": "hipergeométrica describe experimentos en donde se seleccionan los elementos al azar sin reemplazo. Ejemplo: Bolsa con 10 balotas, 6 rojas y 4 verdes. Probabilidad de seleccionar 4 y que 2 sean verdes. Agregue un pie de página 51",
+        "distancia": 0.5098689952375567
+      },
+      {
+        "id": 157,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 2,
+        "texto": "de hiperparámetros - GridSearch 17 Bloque 3 - Regresión, Clustering y Reducción de Dimensionalidad Regresión Lineal 18 Extensiones de la Regresión Lineal - Interacciones no-lineales - Regularización 19 Evaluación de Modelos de Regresión 20 Intro aprendizaje no supervisado - Clustering 21 Reducción de dimensionalidad: SVD (Descomposicion en valores singulares) 22 PCA (Análisis de Componentes Principales) 23 t-SNE 24",
+        "distancia": 0.5178336059401512
+      },
+      {
+        "id": 170,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 15,
+        "texto": "FR Machine Learning – Bloque 3 – Amadeo Ancarani Regularización 15",
+        "distancia": 0.5484828352928162
+      },
+      {
+        "id": 201,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 43,
+        "texto": "1. Regresión Lineal 2. Extensiones de la Regresión Lineal - Interacciones no- lineales - Regularización 3. Evaluación de Modelos de Regresión 4. Intro aprendizaje no supervisado - Clustering - Métricas 5. Reducción de dimensionalidad: SVD (Descomposicion en valores singulares) 6. PCA (Análisis de Componentes Principales) 7. tSNE Bloque 3 – Regresión, Clustering y Reducción de Dimensionalidad",
+        "distancia": 0.5540456771850586
+      }
+    ],
+    "contextos": [
+      {
+        "id": 57,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 51,
+        "texto": "hipergeométrica describe experimentos en donde se seleccionan los elementos al azar sin reemplazo. Ejemplo: Bolsa con 10 balotas, 6 rojas y 4 verdes. Probabilidad de seleccionar 4 y que 2 sean verdes. Agregue un pie de página 51",
+        "distancia": 0.5098689952375567
+      },
+      {
+        "id": 157,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 2,
+        "texto": "de hiperparámetros - GridSearch 17 Bloque 3 - Regresión, Clustering y Reducción de Dimensionalidad Regresión Lineal 18 Extensiones de la Regresión Lineal - Interacciones no-lineales - Regularización 19 Evaluación de Modelos de Regresión 20 Intro aprendizaje no supervisado - Clustering 21 Reducción de dimensionalidad: SVD (Descomposicion en valores singulares) 22 PCA (Análisis de Componentes Principales) 23 t-SNE 24",
+        "distancia": 0.5178336059401512
+      },
+      {
+        "id": 170,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 15,
+        "texto": "FR Machine Learning – Bloque 3 – Amadeo Ancarani Regularización 15",
+        "distancia": 0.5484828352928162
+      },
+      {
+        "id": 201,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 43,
+        "texto": "1. Regresión Lineal 2. Extensiones de la Regresión Lineal - Interacciones no- lineales - Regularización 3. Evaluación de Modelos de Regresión 4. Intro aprendizaje no supervisado - Clustering - Métricas 5. Reducción de dimensionalidad: SVD (Descomposicion en valores singulares) 6. PCA (Análisis de Componentes Principales) 7. tSNE Bloque 3 – Regresión, Clustering y Reducción de Dimensionalidad",
+        "distancia": 0.5540456771850586
+      }
+    ],
+    "ruta": "respuesta"
+  }
+}

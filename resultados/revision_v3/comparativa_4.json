@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "consulta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "reescritura": "original",
+    "respuesta": "Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para [Machine Learning - Bloque 1.pdf, p.79]",
+    "recuperados": [
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.2636871337890625
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.34707504510879517
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.3693032640634011
+      },
+      {
+        "id": 21,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 19,
+        "texto": "FR PRIMEROS PASOS CON PYTHON TIPOS DE DATOS Machine Learning – Clase 1 19 ¿Podemos pasar de un tipo de dato a otro? ¡Sí! La solución es ser explícitos si deseamos que nuestra variable sea de algún tipo en particular.",
+        "distancia": 0.4077079539124928
+      }
+    ],
+    "contextos": [
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.2636871337890625
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.34707504510879517
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.3693032640634011
+      },
+      {
+        "id": 21,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 19,
+        "texto": "FR PRIMEROS PASOS CON PYTHON TIPOS DE DATOS Machine Learning – Clase 1 19 ¿Podemos pasar de un tipo de dato a otro? ¡Sí! La solución es ser explícitos si deseamos que nuestra variable sea de algún tipo en particular.",
+        "distancia": 0.4077079539124928
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "consulta": "validación cruzada, entrenamiento, evaluación",
+    "reescritura": "expandida",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 89,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "de entrenamiento (train) y conjunto de validación y finalmente para las pruebas finales el test. Se toman muestras aleatorias -no en secuencia, si no, mezclado. Test ValidaciónTrain",
+        "distancia": 0.3444098624938797
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.47734254598617554
+      },
+      {
+        "id": 112,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 19,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.5216262923701819
+      },
+      {
+        "id": 117,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 24,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.5216262923701819
+      }
+    ],
+    "contextos": [
+      {
+        "id": 89,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "de entrenamiento (train) y conjunto de validación y finalmente para las pruebas finales el test. Se toman muestras aleatorias -no en secuencia, si no, mezclado. Test ValidaciónTrain",
+        "distancia": 0.3444098624938797
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.47734254598617554
+      },
+      {
+        "id": 112,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 19,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.5216262923701819
+      },
+      {
+        "id": 117,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 24,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.5216262923701819
+      }
+    ],
+    "ruta": "abstencion"
+  }
+}

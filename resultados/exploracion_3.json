@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "consulta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "reescritura": "original",
+    "respuesta": "Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. [Machine Learning - Bloque 1.pdf, p.16]",
+    "recuperados": [
+      {
+        "id": 1,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 1,
+        "texto": "Data Analytics A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.43744616024035665
+      },
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4620869755744934
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.47655847808370033
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.48642596521532233
+      }
+    ],
+    "contextos": [
+      {
+        "id": 1,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 1,
+        "texto": "Data Analytics A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.43744616024035665
+      },
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4620869755744934
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.47655847808370033
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.48642596521532233
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "consulta": "Técnicas de agrupamiento de datos sin etiquetas en Machine Learning",
+    "reescritura": "reescrita",
+    "respuesta": "• Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). [Machine Learning - Bloque 3.pdf, p.21]",
+    "recuperados": [
+      {
+        "id": 3,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 2,
+        "texto": "Machine Learning 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17",
+        "distancia": 0.26803044867333947
+      },
+      {
+        "id": 176,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 21,
+        "texto": "FR Machine Learning • Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). • A diferencia del Aprendizaje Supervisado, el objetivo ya no pasa por predecir la etiqueta, sino por encontrar patrones en el set de datos. • Las principales herramientas en Aprendizaje No Supervisado son: • Clustering • Reducción de dimensionalidad 21 Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.27929774275990726
+      },
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.27940054413083326
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.3020057262185636
+      }
+    ],
+    "contextos": [
+      {
+        "id": 3,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 2,
+        "texto": "Machine Learning 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17",
+        "distancia": 0.26803044867333947
+      },
+      {
+        "id": 176,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 21,
+        "texto": "FR Machine Learning • Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). • A diferencia del Aprendizaje Supervisado, el objetivo ya no pasa por predecir la etiqueta, sino por encontrar patrones en el set de datos. • Las principales herramientas en Aprendizaje No Supervisado son: • Clustering • Reducción de dimensionalidad 21 Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.27929774275990726
+      },
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.27940054413083326
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.3020057262185636
+      }
+    ],
+    "ruta": "respuesta"
+  }
+}

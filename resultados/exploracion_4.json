@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "consulta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "reescritura": "original",
+    "respuesta": "Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para [Machine Learning - Bloque 1.pdf, p.79]",
+    "recuperados": [
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.2636871337890625
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.34707504510879517
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.3693032640634011
+      },
+      {
+        "id": 21,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 19,
+        "texto": "FR PRIMEROS PASOS CON PYTHON TIPOS DE DATOS Machine Learning – Clase 1 19 ¿Podemos pasar de un tipo de dato a otro? ¡Sí! La solución es ser explícitos si deseamos que nuestra variable sea de algún tipo en particular.",
+        "distancia": 0.4077079539124928
+      }
+    ],
+    "contextos": [
+      {
+        "id": 61,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 53,
+        "texto": "aplicación y es que cuando un conjunto de datos es representado por un modelo teórico, esta distribución puede ser utilizada para controlar cuán bien se ajustan los valores predichos por el modelo, y los datos realmente observados. Ejemplo: Criterio de ramificación en árboles, pruebas de hipótesis. La densidad T-Student sirve para probar si la diferencia entre las medias de dos muestras de observaciones es estadísticamente significativa. Ejemplo: esta distribución nos podría ayudar a determinar",
+        "distancia": 0.2636871337890625
+      },
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.34707504510879517
+      },
+      {
+        "id": 7,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "FR Objetivo de la Ciencia de Datos El objetivo de esta ciencia es convertir datos en información, a través diferentes métodos, como por ejemplo: automatizar procesos, asesorar en la toma de decisiones a través del uso de estadísticas y predicciones con modelos de Machine Learning. Nuestro desafío es entrenarte para que puedas tomar datos en estado “crudo”, limpiar los errores de las fuentes, visualizarlos de manera correcta y eficiente y entrenar modelos que ayuden a predecir. Machine Learning",
+        "distancia": 0.3693032640634011
+      },
+      {
+        "id": 21,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 19,
+        "texto": "FR PRIMEROS PASOS CON PYTHON TIPOS DE DATOS Machine Learning – Clase 1 19 ¿Podemos pasar de un tipo de dato a otro? ¡Sí! La solución es ser explícitos si deseamos que nuestra variable sea de algún tipo en particular.",
+        "distancia": 0.4077079539124928
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Para qué se separan unos datos para enseñar al modelo y otros para comprobar si funciona?",
+    "consulta": "¿Qué es la división de entrenamiento y prueba en Machine Learning?",
+    "reescritura": "reescrita",
+    "respuesta": "La tarea está asociada a una función objetivo desconocida. [Machine Learning - Bloque 2.pdf, p.5]",
+    "recuperados": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.22507982478259392
+      },
+      {
+        "id": 97,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "texto": "FR Machine Learning – Bloque 2 – Amadeo Ancarani Machine Learning • ¿Qué es el ML? • El Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. • La tarea está asociada a una función objetivo desconocida. Por ejemplo, “separar puntos naranjas de azules”, “detectar spam” o ”calcular el precio de una propiedad”. • Un programa aprende una tarea, si su performance mejora con la experiencia 5 Veamos el siguiente",
+        "distancia": 0.23246293358173342
+      },
+      {
+        "id": 92,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 1,
+        "texto": "Machine Learning A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.25066474827124885
+      },
+      {
+        "id": 154,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 1,
+        "texto": "Machine Learning A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.25066474827124885
+      }
+    ],
+    "contextos": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.22507982478259392
+      },
+      {
+        "id": 97,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "texto": "FR Machine Learning – Bloque 2 – Amadeo Ancarani Machine Learning • ¿Qué es el ML? • El Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. • La tarea está asociada a una función objetivo desconocida. Por ejemplo, “separar puntos naranjas de azules”, “detectar spam” o ”calcular el precio de una propiedad”. • Un programa aprende una tarea, si su performance mejora con la experiencia 5 Veamos el siguiente",
+        "distancia": 0.23246293358173342
+      },
+      {
+        "id": 92,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 1,
+        "texto": "Machine Learning A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.25066474827124885
+      },
+      {
+        "id": 154,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 1,
+        "texto": "Machine Learning A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.25066474827124885
+      }
+    ],
+    "ruta": "respuesta"
+  }
+}

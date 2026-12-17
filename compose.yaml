@@ -1,0 +1,19 @@
+name: sesion10-rag
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: sesion10
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: demo_sesion10_local
+    ports:
+      - "127.0.0.1:5550:5432"
+    volumes:
+      - datos:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d sesion10"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  datos:

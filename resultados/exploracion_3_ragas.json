@@ -1,0 +1,40 @@
+{
+  "ragas": "0.3.9",
+  "juez": "llama3.1",
+  "scores": {
+    "antes": {
+      "faithfulness": 0.5,
+      "estado": "medido"
+    },
+    "despues": {
+      "faithfulness": 0.5,
+      "estado": "medido"
+    }
+  },
+  "trazas": [
+    {
+      "faithfulness": {
+        "statement_generator_prompt": {
+          "input": "question='¿Cómo se agrupan los datos cuando no tienen etiquetas?' answer='Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. [Machine Learning - Bloque 1.pdf, p.16]'",
+          "output": "statements=['Los datos se agrupan cuando no tienen etiquetas.', 'Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.']"
+        },
+        "n_l_i_statement_prompt": {
+          "input": "context='Data Analytics A m a d e o G u s t a v o A n c a r a n i\\nFRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani\\nFR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’\\nFR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables' statements=['Los datos se agrupan cuando no tienen etiquetas.', 'Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.']",
+          "output": "statements=[StatementFaithfulnessAnswer(statement='Los datos se agrupan cuando no tienen etiquetas.', reason='The context mentions that the objective is to find groups (clusters) in which instances are similar, but it does not specify that the data must have labels. Therefore, it cannot be deduced that the data must have labels for clustering.', verdict=0), StatementFaithfulnessAnswer(statement='Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.', reason='The context explicitly mentions that we can make \"conjuntos\" of things and group them in specific ways, which implies the ability to create sets and group data.', verdict=1)]"
+        }
+      }
+    },
+    {
+      "faithfulness": {
+        "statement_generator_prompt": {
+          "input": "question='¿Cómo se agrupan los datos cuando no tienen etiquetas?' answer='• Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). [Machine Learning - Bloque 3.pdf, p.21]'",
+          "output": "statements=['Los datos sin etiquetas se agrupan en Aprendizaje No Supervisado.', 'Aprendizaje No Supervisado es el conjunto de métodos para trabajar con datos que no tienen asociadas una etiqueta.', 'Una etiqueta es un valor o una clase asociada a cada dato.', 'Los datos sin etiquetas son instancias.']"
+        },
+        "n_l_i_statement_prompt": {
+          "input": "context='Machine Learning 9 Bloque 2 - Clasificación Intro aprendizaje supervisado - Clasificación 10 Descenso por gradiente - Regresión Logística 11 SVM 12 Árboles de decisión y kNN 13 Ensambles - bagging - random forest - boosting 14 Evaluación de Modelos de Clasificación 15 Validación Cruzada y selección de modelos. Curva ROC. 16 Optimización de hiperparámetros - GridSearch 17\\nFR Machine Learning • Llamamos Aprendizaje No Supervisado a los métodos para trabajar con datos (instancias) que no tienen asociados una etiqueta (una clase o un valor). • A diferencia del Aprendizaje Supervisado, el objetivo ya no pasa por predecir la etiqueta, sino por encontrar patrones en el set de datos. • Las principales herramientas en Aprendizaje No Supervisado son: • Clustering • Reducción de dimensionalidad 21 Machine Learning – Bloque 3 – Amadeo Ancarani\\nMachine Learning – Clase 1 47\\nFR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables' statements=['Los datos sin etiquetas se agrupan en Aprendizaje No Supervisado.', 'Aprendizaje No Supervisado es el conjunto de métodos para trabajar con datos que no tienen asociadas una etiqueta.', 'Una etiqueta es un valor o una clase asociada a cada dato.', 'Los datos sin etiquetas son instancias.']",
+          "output": "statements=[StatementFaithfulnessAnswer(statement='Los datos sin etiquetas se agrupan en Aprendizaje No Supervisado.', reason='The context explicitly mentions that Aprendizaje No Supervisado refers to methods for working with data without associated labels, which implies that such data is grouped together.', verdict=1), StatementFaithfulnessAnswer(statement='Aprendizaje No Supervisado es el conjunto de métodos para trabajar con datos que no tienen asociadas una etiqueta.', reason='The context states that Aprendizaje No Supervisado refers to methods for working with data without associated labels, which directly supports this statement.', verdict=1), StatementFaithfulnessAnswer(statement='Una etiqueta es un valor o una clase asociada a cada dato.', reason=\"The context does not explicitly mention what an 'etiqueta' is, but based on the surrounding information, it can be inferred that a label refers to a class or value associated with each data point. However, this inference is not directly supported by the text.\", verdict=0), StatementFaithfulnessAnswer(statement='Los datos sin etiquetas son instancias.', reason=\"The context mentions 'instancias' (instances) in relation to Aprendizaje No Supervisado, but it does not explicitly state that data without labels are instances. This statement cannot be directly inferred from the given text.\", verdict=0)]"
+        }
+      }
+    }
+  ]
+}

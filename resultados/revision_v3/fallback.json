@@ -1,0 +1,107 @@
+{
+  "¿Cuál es la receta de la tortilla de patatas?": {
+    "pregunta": "¿Cuál es la receta de la tortilla de patatas?",
+    "consulta": "recetas de tortilla de patatas",
+    "reescritura": "reescrita",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 75,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 66,
+        "texto": "FR Agregar un pie de página 66 Seaborn",
+        "distancia": 0.7346146106719971
+      },
+      {
+        "id": 30,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 28,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Loops - For Las listas pueden contener texto. Veamos un ejemplo donde creamos una nueva lista Agregue un pie de página 28",
+        "distancia": 0.7828937768936157
+      },
+      {
+        "id": 98,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "texto": "tarea, si su performance mejora con la experiencia 5 Veamos el siguiente video",
+        "distancia": 0.8061874806880951
+      },
+      {
+        "id": 28,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 26,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Loops - For Los Loops en programación son bloques de código que, dadas ciertas condiciones, “hacen algo” una cierta cantidad de veces. El For es un tipo de Loop que repite un bloque de código tantas veces como elementos haya en una lista dada: 26",
+        "distancia": 0.8292807442378551
+      }
+    ],
+    "contextos": [],
+    "ruta": "sin_contexto"
+  },
+  "¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?": {
+    "pregunta": "¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?",
+    "consulta": "precios de cursos de Aprendizaje Automático",
+    "reescritura": "reescrita",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.5355083346366882
+      },
+      {
+        "id": 97,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "texto": "FR Machine Learning – Bloque 2 – Amadeo Ancarani Machine Learning • ¿Qué es el ML? • El Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. • La tarea está asociada a una función objetivo desconocida. Por ejemplo, “separar puntos naranjas de azules”, “detectar spam” o ”calcular el precio de una propiedad”. • Un programa aprende una tarea, si su performance mejora con la experiencia 5 Veamos el siguiente",
+        "distancia": 0.5449250665262373
+      },
+      {
+        "id": 112,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 19,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.574194158661713
+      },
+      {
+        "id": 117,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 24,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.574194158661713
+      }
+    ],
+    "contextos": [
+      {
+        "id": 88,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 79,
+        "texto": "FRModelos de Predicción 1 . C o n c e p t o s b á s i c o s 79 Aprendizaje Supervisado En el aprendizaje automático, un modelo que modela demasiado bien los datos de entrenamiento se denomina sobreajuste. Esto ocurre cuando un modelo ‘se aprende de memoria’ al conjunto de entrenamiento o “no generaliza correctamente”. Para entrenar nuestro modelo de Machine Learning debemos separemos el conjunto de datos inicial en 3: conjunto de entrenamiento (train) y conjunto de validación y finalmente para",
+        "distancia": 0.5355083346366882
+      },
+      {
+        "id": 97,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 5,
+        "texto": "FR Machine Learning – Bloque 2 – Amadeo Ancarani Machine Learning • ¿Qué es el ML? • El Aprendizaje Automático (o Machine Learning) se dedica al estudio de los programas que aprenden a realizar una tarea en base a la experiencia. • La tarea está asociada a una función objetivo desconocida. Por ejemplo, “separar puntos naranjas de azules”, “detectar spam” o ”calcular el precio de una propiedad”. • Un programa aprende una tarea, si su performance mejora con la experiencia 5 Veamos el siguiente",
+        "distancia": 0.5449250665262373
+      },
+      {
+        "id": 112,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 19,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.574194158661713
+      },
+      {
+        "id": 117,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 24,
+        "texto": "1. Intro a ML 2. Intro aprendizaje supervisado - Clasificación 3. Descenso por gradiente - Regresión Logística 4. Árboles de decisión y kNN 5. SVM 6. Ensambles - bagging - random forest - boosting 7. Evaluación de Modelos de Clasificación 8. Validación Cruzada y selección de modelos. 9. Optimización de hiperparámetros - GridSearch Bloque 2 - Clasificación",
+        "distancia": 0.574194158661713
+      }
+    ],
+    "ruta": "abstencion"
+  }
+}

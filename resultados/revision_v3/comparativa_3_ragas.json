@@ -1,0 +1,40 @@
+{
+  "ragas": "0.3.9",
+  "juez": "llama3.1",
+  "scores": {
+    "antes": {
+      "faithfulness": 0.5,
+      "estado": "medido"
+    },
+    "despues": {
+      "faithfulness": 0.6666666666666666,
+      "estado": "medido"
+    }
+  },
+  "trazas": [
+    {
+      "faithfulness": {
+        "statement_generator_prompt": {
+          "input": "question='¿Cómo se agrupan los datos cuando no tienen etiquetas?' answer='Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. [Machine Learning - Bloque 1.pdf, p.16]'",
+          "output": "statements=['Los datos se agrupan cuando no tienen etiquetas.', 'Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.']"
+        },
+        "n_l_i_statement_prompt": {
+          "input": "context='Data Analytics A m a d e o G u s t a v o A n c a r a n i\\nFRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani\\nFR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’\\nFR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables' statements=['Los datos se agrupan cuando no tienen etiquetas.', 'Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.']",
+          "output": "statements=[StatementFaithfulnessAnswer(statement='Los datos se agrupan cuando no tienen etiquetas.', reason='The context mentions that the objective is to find groups (clusters) in which instances are similar, but it does not specify that the data must have labels. Therefore, it cannot be deduced that the data must have labels for clustering.', verdict=0), StatementFaithfulnessAnswer(statement='Se pueden hacer conjuntos de cosas y agruparlas de formas específicas.', reason='The context explicitly mentions that we can make \"conjuntos\" of things and group them in specific ways, which implies the ability to create sets and group data.', verdict=1)]"
+        }
+      }
+    },
+    {
+      "faithfulness": {
+        "statement_generator_prompt": {
+          "input": "question='¿Cómo se agrupan los datos cuando no tienen etiquetas?' answer='Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). [Machine Learning - Bloque 3.pdf, p.22]'",
+          "output": "statements=['A set of data is given.', 'The objective will be to find groups (clusters) in the data where instances belonging to them are similar (are close).', 'In Machine Learning - Bloque 3.pdf, page 22, it is mentioned.']"
+        },
+        "n_l_i_statement_prompt": {
+          "input": "context='FRClustering - Métricas 37 • Buscamos una medida para la validación e interpretación de clusters en un dataset. Machine Learning – Bloque 3 – Amadeo Ancarani\\nFRMétricas: Silhouette 39 • Es una medida para la validación e interpretación de clusters en un dataset (para cualquier método de clustering que hayan usado). Machine Learning – Bloque 3 – Amadeo Ancarani\\nFRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani\\nFRMétricas: Distancia al centroide (K-Means) 38 • Buscamos una medida para evaluar qué tan bien resulta el clustering en K-Means. Machine Learning – Bloque 3 – Amadeo Ancarani' statements=['A set of data is given.', 'The objective will be to find groups (clusters) in the data where instances belonging to them are similar (are close).', 'In Machine Learning - Bloque 3.pdf, page 22, it is mentioned.']",
+          "output": "statements=[StatementFaithfulnessAnswer(statement='A set of data is given.', reason='The context explicitly mentions that a dataset is provided for clustering.', verdict=1), StatementFaithfulnessAnswer(statement='The objective will be to find groups (clusters) in the data where instances belonging to them are similar (are close).', reason='This statement directly aligns with the description of FRClustering, which is about finding clusters in a dataset.', verdict=1), StatementFaithfulnessAnswer(statement='In Machine Learning - Bloque 3.pdf, page 22, it is mentioned.', reason='The context does not mention anything related to a PDF file or specific pages within such files. It only discusses clustering and its metrics.', verdict=0)]"
+        }
+      }
+    }
+  ]
+}

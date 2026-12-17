@@ -1,0 +1,136 @@
+{
+  "¿Cuál es la receta de la tortilla de patatas?": {
+    "pregunta": "¿Cuál es la receta de la tortilla de patatas?",
+    "consulta": "receta de tortilla de patatas en Machine Learning",
+    "reescritura": "reescrita",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.3189070604928804
+      },
+      {
+        "id": 9,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 7,
+        "texto": "FR Machine Learning – Clase 1 7",
+        "distancia": 0.3283423185348463
+      },
+      {
+        "id": 193,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 35,
+        "texto": "FR Machine Learning – Clase 2 35",
+        "distancia": 0.34151999253272924
+      },
+      {
+        "id": 8,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "y eficiente y entrenar modelos que ayuden a predecir. Machine Learning – Clase 1 6",
+        "distancia": 0.3450608469636507
+      }
+    ],
+    "contextos": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.3189070604928804
+      },
+      {
+        "id": 9,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 7,
+        "texto": "FR Machine Learning – Clase 1 7",
+        "distancia": 0.3283423185348463
+      },
+      {
+        "id": 193,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 35,
+        "texto": "FR Machine Learning – Clase 2 35",
+        "distancia": 0.34151999253272924
+      },
+      {
+        "id": 8,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "y eficiente y entrenar modelos que ayuden a predecir. Machine Learning – Clase 1 6",
+        "distancia": 0.3450608469636507
+      }
+    ],
+    "ruta": "abstencion"
+  },
+  "¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?": {
+    "pregunta": "¿Cuánto cuesta en euros la matrícula de este curso de Machine Learning?",
+    "consulta": "Precio de la matrícula del curso de Machine Learning",
+    "reescritura": "reescrita",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.2716744865983113
+      },
+      {
+        "id": 193,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 35,
+        "texto": "FR Machine Learning – Clase 2 35",
+        "distancia": 0.3377761647434431
+      },
+      {
+        "id": 8,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "y eficiente y entrenar modelos que ayuden a predecir. Machine Learning – Clase 1 6",
+        "distancia": 0.34193863599578056
+      },
+      {
+        "id": 202,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 44,
+        "texto": "FRReducción de dimensionalidad Machine Learning – Clase 2 44",
+        "distancia": 0.34457854563934154
+      }
+    ],
+    "contextos": [
+      {
+        "id": 145,
+        "documento": "Machine Learning - Bloque 2.pdf",
+        "pagina": 47,
+        "texto": "Machine Learning – Clase 1 47",
+        "distancia": 0.2716744865983113
+      },
+      {
+        "id": 193,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 35,
+        "texto": "FR Machine Learning – Clase 2 35",
+        "distancia": 0.3377761647434431
+      },
+      {
+        "id": 8,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 6,
+        "texto": "y eficiente y entrenar modelos que ayuden a predecir. Machine Learning – Clase 1 6",
+        "distancia": 0.34193863599578056
+      },
+      {
+        "id": 202,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 44,
+        "texto": "FRReducción de dimensionalidad Machine Learning – Clase 2 44",
+        "distancia": 0.34457854563934154
+      }
+    ],
+    "ruta": "abstencion"
+  }
+}

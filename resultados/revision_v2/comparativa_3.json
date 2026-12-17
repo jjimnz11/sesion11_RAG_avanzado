@@ -1,0 +1,136 @@
+{
+  "antes": {
+    "pregunta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "consulta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "reescritura": "original",
+    "respuesta": "Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. [Machine Learning - Bloque 1.pdf, p.16]",
+    "recuperados": [
+      {
+        "id": 1,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 1,
+        "texto": "Data Analytics A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.43744616024035665
+      },
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4620869755744934
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.47655847808370033
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.48642596521532233
+      }
+    ],
+    "contextos": [
+      {
+        "id": 1,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 1,
+        "texto": "Data Analytics A m a d e o G u s t a v o A n c a r a n i",
+        "distancia": 0.43744616024035665
+      },
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.4620869755744934
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.47655847808370033
+      },
+      {
+        "id": 18,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 16,
+        "texto": "FR PRIMEROS PASOS CON PYTHON UN LENGUAJE DE PROGRAMACIÓN VIENE CON... Machine Learning – Clase 1 16 Tipos de datos básicos Números (enteros y flotantes), texto, variables de verdad (bool), etc. Estructuras de datos Podemos hacer “conjuntos” de cosas y agruparlas de formas específicas. ¡Y vienen con funcionalidades propias! Ejemplo: listas. funciones propias Ejemplo: print(), type(), etc Vimos, además, que podemos definir Variables",
+        "distancia": 0.48642596521532233
+      }
+    ],
+    "ruta": "respuesta"
+  },
+  "despues": {
+    "pregunta": "¿Cómo se agrupan los datos cuando no tienen etiquetas?",
+    "consulta": "¿Cómo se agrupan los datos cuando no tienen etiquetas? clustering sin etiquetas",
+    "reescritura": "expandida",
+    "respuesta": "No lo sé",
+    "recuperados": [
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.3651871681213379
+      },
+      {
+        "id": 195,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 37,
+        "texto": "FRClustering - Métricas 37 • Buscamos una medida para la validación e interpretación de clusters en un dataset. Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.38041397216403205
+      },
+      {
+        "id": 197,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 39,
+        "texto": "FRMétricas: Silhouette 39 • Es una medida para la validación e interpretación de clusters en un dataset (para cualquier método de clustering que hayan usado). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.42538494761169177
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.4764280631287051
+      }
+    ],
+    "contextos": [
+      {
+        "id": 177,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 22,
+        "texto": "FRClustering 22 • Dado un set de datos, nuestro objetivo será encontrar grupos (clusters) en los cuales las instancias pertenecientes sean parecidas (estén “cerca”). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.3651871681213379
+      },
+      {
+        "id": 195,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 37,
+        "texto": "FRClustering - Métricas 37 • Buscamos una medida para la validación e interpretación de clusters en un dataset. Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.38041397216403205
+      },
+      {
+        "id": 197,
+        "documento": "Machine Learning - Bloque 3.pdf",
+        "pagina": 39,
+        "texto": "FRMétricas: Silhouette 39 • Es una medida para la validación e interpretación de clusters en un dataset (para cualquier método de clustering que hayan usado). Machine Learning – Bloque 3 – Amadeo Ancarani",
+        "distancia": 0.42538494761169177
+      },
+      {
+        "id": 26,
+        "documento": "Machine Learning - Bloque 1.pdf",
+        "pagina": 24,
+        "texto": "FR PRIMEROS PASOS CON PYTHON Operaciones con LISTAS Machine Learning – Clase 1 24 Las listas se pueden sumar entre sí (se concatenan). También se les puede agregar un elemento nuevo mediante el método ‘.append()’",
+        "distancia": 0.4764280631287051
+      }
+    ],
+    "ruta": "abstencion"
+  }
+}
